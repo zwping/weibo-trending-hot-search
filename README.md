@@ -14,8 +14,85 @@
 ## 今日热门搜索
 
 <!-- BEGIN -->
-<!-- 最后更新时间 Tue Dec 08 2026 06:59:39 GMT+0800 (China Standard Time) -->
+<!-- 最后更新时间 Tue Dec 08 2026 16:17:22 GMT+0800 (China Standard Time) -->
 
+1. [总书记勉励文艺工作者扎根人民](https://s.weibo.com//weibo?q=%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%8B%89%E5%8A%B1%E6%96%87%E8%89%BA%E5%B7%A5%E4%BD%9C%E8%80%85%E6%89%8E%E6%A0%B9%E4%BA%BA%E6%B0%91%23&Refer=new_time)
+   [热]
+1. [梁杰财遇害案震动中美舆论](https://s.weibo.com//weibo?q=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E5%AE%B3%E6%A1%88%E9%9C%87%E5%8A%A8%E4%B8%AD%E7%BE%8E%E8%88%86%E8%AE%BA%23&t=31&band_rank=1&Refer=top)
+   [新]
+1. [原来眼睛生病了世界是这个样子](https://s.weibo.com//weibo?q=%23%E5%8E%9F%E6%9D%A5%E7%9C%BC%E7%9D%9B%E7%94%9F%E7%97%85%E4%BA%86%E4%B8%96%E7%95%8C%E6%98%AF%E8%BF%99%E4%B8%AA%E6%A0%B7%E5%AD%90%23&t=31&band_rank=2&Refer=top)
+   [热]
+1. [2026中国经济高频词](https://s.weibo.com//weibo?q=%232026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%AB%98%E9%A2%91%E8%AF%8D%23&t=31&band_rank=3&Refer=top)
+   [新]
+1. [孩子被喂布洛芬2年确诊肾病综合征](https://s.weibo.com//weibo?q=%23%E5%AD%A9%E5%AD%90%E8%A2%AB%E5%96%82%E5%B8%83%E6%B4%9B%E8%8A%AC2%E5%B9%B4%E7%A1%AE%E8%AF%8A%E8%82%BE%E7%97%85%E7%BB%BC%E5%90%88%E5%BE%81%23&t=31&band_rank=4&Refer=top)
+1. [曝湖南卫视跨年演唱会嘉宾](https://s.weibo.com//weibo?q=%23%E6%9B%9D%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%98%89%E5%AE%BE%23&t=31&band_rank=5&Refer=top)
+   [新]
+1. [小罗伯特唐尼后天将来华宣传复联5](https://s.weibo.com//weibo?q=%23%E5%B0%8F%E7%BD%97%E4%BC%AF%E7%89%B9%E5%94%90%E5%B0%BC%E5%90%8E%E5%A4%A9%E5%B0%86%E6%9D%A5%E5%8D%8E%E5%AE%A3%E4%BC%A0%E5%A4%8D%E8%81%945%23&t=31&band_rank=6&Refer=top)
+   [新]
+1. [吴彦祖再为梁杰财发声](https://s.weibo.com//weibo?q=%23%E5%90%B4%E5%BD%A6%E7%A5%96%E5%86%8D%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%8F%91%E5%A3%B0%23&t=31&band_rank=7&Refer=top)
+   [新]
+1. [TheShy没有拉扯iG](https://s.weibo.com//weibo?q=%23TheShy%E6%B2%A1%E6%9C%89%E6%8B%89%E6%89%AFiG%23&t=31&band_rank=8&Refer=top)
+   [新]
+1. [现在吊水扎针都发展到这个程度了](https://s.weibo.com//weibo?q=%23%E7%8E%B0%E5%9C%A8%E5%90%8A%E6%B0%B4%E6%89%8E%E9%92%88%E9%83%BD%E5%8F%91%E5%B1%95%E5%88%B0%E8%BF%99%E4%B8%AA%E7%A8%8B%E5%BA%A6%E4%BA%86%23&t=31&band_rank=9&Refer=top)
+1. [多位韩裔演员为梁杰财发声捐款](https://s.weibo.com//weibo?q=%E5%A4%9A%E4%BD%8D%E9%9F%A9%E8%A3%94%E6%BC%94%E5%91%98%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%8F%91%E5%A3%B0%E6%8D%90%E6%AC%BE&t=31&band_rank=10&Refer=top)
+   [新]
+1. [小罗伯特唐尼 无视刘思慕](https://s.weibo.com//weibo?q=%E5%B0%8F%E7%BD%97%E4%BC%AF%E7%89%B9%E5%94%90%E5%B0%BC%20%E6%97%A0%E8%A7%86%E5%88%98%E6%80%9D%E6%85%95&t=31&band_rank=11&Refer=top)
+   [热]
+1. [梁杰财](https://s.weibo.com//weibo?q=%E6%A2%81%E6%9D%B0%E8%B4%A2&t=31&band_rank=12&Refer=top) [新]
+1. [人民日报谈赵丽颖等人担任体制内职务](https://s.weibo.com//weibo?q=%23%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%B0%88%E8%B5%B5%E4%B8%BD%E9%A2%96%E7%AD%89%E4%BA%BA%E6%8B%85%E4%BB%BB%E4%BD%93%E5%88%B6%E5%86%85%E8%81%8C%E5%8A%A1%23&t=31&band_rank=13&Refer=top)
+   [热]
+1. [纽约地铁又一名亚裔遇袭](https://s.weibo.com//weibo?q=%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E5%8F%88%E4%B8%80%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD&t=31&band_rank=14&Refer=top)
+1. [纽约地铁亚裔男子遭围殴无人相助](https://s.weibo.com//weibo?q=%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E4%BA%9A%E8%A3%94%E7%94%B7%E5%AD%90%E9%81%AD%E5%9B%B4%E6%AE%B4%E6%97%A0%E4%BA%BA%E7%9B%B8%E5%8A%A9&t=31&band_rank=15&Refer=top)
+1. [杨紫琼为梁杰财捐款](https://s.weibo.com//weibo?q=%23%E6%9D%A8%E7%B4%AB%E7%90%BC%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%8D%90%E6%AC%BE%23&t=31&band_rank=16&Refer=top)
+1. [张佳宁产后首条动态](https://s.weibo.com//weibo?q=%23%E5%BC%A0%E4%BD%B3%E5%AE%81%E4%BA%A7%E5%90%8E%E9%A6%96%E6%9D%A1%E5%8A%A8%E6%80%81%23&t=31&band_rank=17&Refer=top)
+1. [王楚然逗黄景瑜](https://s.weibo.com//weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E9%80%97%E9%BB%84%E6%99%AF%E7%91%9C%23&t=31&band_rank=18&Refer=top)
+1. [男子掌掴空姐后因高龄不适暂未问询](https://s.weibo.com//weibo?q=%23%E7%94%B7%E5%AD%90%E6%8E%8C%E6%8E%B4%E7%A9%BA%E5%A7%90%E5%90%8E%E5%9B%A0%E9%AB%98%E9%BE%84%E4%B8%8D%E9%80%82%E6%9A%82%E6%9C%AA%E9%97%AE%E8%AF%A2%23&t=31&band_rank=19&Refer=top)
+   [新]
+1. [任时完晒与薛仁雅合照](https://s.weibo.com//weibo?q=%23%E4%BB%BB%E6%97%B6%E5%AE%8C%E6%99%92%E4%B8%8E%E8%96%9B%E4%BB%81%E9%9B%85%E5%90%88%E7%85%A7%23&t=31&band_rank=20&Refer=top)
+1. [空姐提醒上洗手间反遭老人一巴掌](https://s.weibo.com//weibo?q=%23%E7%A9%BA%E5%A7%90%E6%8F%90%E9%86%92%E4%B8%8A%E6%B4%97%E6%89%8B%E9%97%B4%E5%8F%8D%E9%81%AD%E8%80%81%E4%BA%BA%E4%B8%80%E5%B7%B4%E6%8E%8C%23&t=31&band_rank=21&Refer=top)
+   [新]
+1. [谷爱凌ins转发了自己的时尚帖](https://s.weibo.com//weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8Cins%E8%BD%AC%E5%8F%91%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E6%97%B6%E5%B0%9A%E5%B8%96&t=31&band_rank=22&Refer=top)
+1. [麻枝准去世](https://s.weibo.com//weibo?q=%E9%BA%BB%E6%9E%9D%E5%87%86%E5%8E%BB%E4%B8%96&t=31&band_rank=23&Refer=top)
+   [新]
+1. [12月12日全美游行](https://s.weibo.com//weibo?q=12%E6%9C%8812%E6%97%A5%E5%85%A8%E7%BE%8E%E6%B8%B8%E8%A1%8C&t=31&band_rank=24&Refer=top)
+1. [NewJeans分开活动](https://s.weibo.com//weibo?q=%23NewJeans%E5%88%86%E5%BC%80%E6%B4%BB%E5%8A%A8%23&t=31&band_rank=25&Refer=top)
+1. [发现AI有点像00年的互联网](https://s.weibo.com//weibo?q=%E5%8F%91%E7%8E%B0AI%E6%9C%89%E7%82%B9%E5%83%8F00%E5%B9%B4%E7%9A%84%E4%BA%92%E8%81%94%E7%BD%91&t=31&band_rank=26&Refer=top)
+1. [田曦薇沈佳润贴贴](https://s.weibo.com//weibo?q=%23%E7%94%B0%E6%9B%A6%E8%96%87%E6%B2%88%E4%BD%B3%E6%B6%A6%E8%B4%B4%E8%B4%B4%23&t=31&band_rank=27&Refer=top)
+   [新]
+1. [赵默笙十年了我还是吃这一套](https://s.weibo.com//weibo?q=%23%E8%B5%B5%E9%BB%98%E7%AC%99%E5%8D%81%E5%B9%B4%E4%BA%86%E6%88%91%E8%BF%98%E6%98%AF%E5%90%83%E8%BF%99%E4%B8%80%E5%A5%97%23&t=31&band_rank=28&Refer=top)
+1. [梁杰财案嫌疑人律师称他还是个孩子](https://s.weibo.com//weibo?q=%23%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%96%91%E4%BA%BA%E5%BE%8B%E5%B8%88%E7%A7%B0%E4%BB%96%E8%BF%98%E6%98%AF%E4%B8%AA%E5%AD%A9%E5%AD%90%23&t=31&band_rank=29&Refer=top)
+   [新]
+1. [美军航母打击群14名水兵自杀身亡](https://s.weibo.com//weibo?q=%23%E7%BE%8E%E5%86%9B%E8%88%AA%E6%AF%8D%E6%89%93%E5%87%BB%E7%BE%A414%E5%90%8D%E6%B0%B4%E5%85%B5%E8%87%AA%E6%9D%80%E8%BA%AB%E4%BA%A1%23&t=31&band_rank=30&Refer=top)
+1. [特朗普称若政府停摆将撤军断援](https://s.weibo.com//weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E8%8B%A5%E6%94%BF%E5%BA%9C%E5%81%9C%E6%91%86%E5%B0%86%E6%92%A4%E5%86%9B%E6%96%AD%E6%8F%B4%23&t=31&band_rank=31&Refer=top)
+   [新]
+1. [成都警方通报持刀伤人案致2死4伤](https://s.weibo.com//weibo?q=%23%E6%88%90%E9%83%BD%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E6%8C%81%E5%88%80%E4%BC%A4%E4%BA%BA%E6%A1%88%E8%87%B42%E6%AD%BB4%E4%BC%A4%23&t=31&band_rank=32&Refer=top)
+   [新]
+1. [沈佳润个人综艺首秀](https://s.weibo.com//weibo?q=%23%E6%B2%88%E4%BD%B3%E6%B6%A6%E4%B8%AA%E4%BA%BA%E7%BB%BC%E8%89%BA%E9%A6%96%E7%A7%80%23&t=31&band_rank=33&Refer=top)
+   [新]
+1. [想花我的钱就必须尊重我](https://s.weibo.com//weibo?q=%E6%83%B3%E8%8A%B1%E6%88%91%E7%9A%84%E9%92%B1%E5%B0%B1%E5%BF%85%E9%A1%BB%E5%B0%8A%E9%87%8D%E6%88%91&t=31&band_rank=34&Refer=top)
+1. [3个硬汉的5天4夜](https://s.weibo.com//weibo?q=%233%E4%B8%AA%E7%A1%AC%E6%B1%89%E7%9A%845%E5%A4%A94%E5%A4%9C%23&t=31&band_rank=35&Refer=top)
+   [新]
+1. [纽约黑人男子谈华人被视作软弱](https://s.weibo.com//weibo?q=%E7%BA%BD%E7%BA%A6%E9%BB%91%E4%BA%BA%E7%94%B7%E5%AD%90%E8%B0%88%E5%8D%8E%E4%BA%BA%E8%A2%AB%E8%A7%86%E4%BD%9C%E8%BD%AF%E5%BC%B1&t=31&band_rank=36&Refer=top)
+1. [卢伟冰称小米18定价4999做不到](https://s.weibo.com//weibo?q=%23%E5%8D%A2%E4%BC%9F%E5%86%B0%E7%A7%B0%E5%B0%8F%E7%B1%B318%E5%AE%9A%E4%BB%B74999%E5%81%9A%E4%B8%8D%E5%88%B0%23&t=31&band_rank=37&Refer=top)
+   [新]
+1. [黄旭熙](https://s.weibo.com//weibo?q=%E9%BB%84%E6%97%AD%E7%86%99&t=31&band_rank=38&Refer=top)
+1. [屋顶上的韩国人 空包弹警告驱散](https://s.weibo.com//weibo?q=%E5%B1%8B%E9%A1%B6%E4%B8%8A%E7%9A%84%E9%9F%A9%E5%9B%BD%E4%BA%BA%20%E7%A9%BA%E5%8C%85%E5%BC%B9%E8%AD%A6%E5%91%8A%E9%A9%B1%E6%95%A3&t=31&band_rank=39&Refer=top)
+   [新]
+1. [金大贤长文喊话纽约市长](https://s.weibo.com//weibo?q=%E9%87%91%E5%A4%A7%E8%B4%A4%E9%95%BF%E6%96%87%E5%96%8A%E8%AF%9D%E7%BA%BD%E7%BA%A6%E5%B8%82%E9%95%BF&t=31&band_rank=40&Refer=top)
+   [新]
+1. [WTT香港总决赛9日赛程](https://s.weibo.com//weibo?q=WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B9%E6%97%A5%E8%B5%9B%E7%A8%8B&t=31&band_rank=41&Refer=top)
+1. [140斤宝妈半年减47斤美回孕前](https://s.weibo.com//weibo?q=%23140%E6%96%A4%E5%AE%9D%E5%A6%88%E5%8D%8A%E5%B9%B4%E5%87%8F47%E6%96%A4%E7%BE%8E%E5%9B%9E%E5%AD%95%E5%89%8D%23&t=31&band_rank=42&Refer=top)
+   [新]
+1. [当年智商税淋浴房拆掉倒贴300](https://s.weibo.com//weibo?q=%E5%BD%93%E5%B9%B4%E6%99%BA%E5%95%86%E7%A8%8E%E6%B7%8B%E6%B5%B4%E6%88%BF%E6%8B%86%E6%8E%89%E5%80%92%E8%B4%B4300&t=31&band_rank=43&Refer=top)
+1. [甲亢哥不知许昕是世界冠军](https://s.weibo.com//weibo?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%8D%E7%9F%A5%E8%AE%B8%E6%98%95%E6%98%AF%E4%B8%96%E7%95%8C%E5%86%A0%E5%86%9B&t=31&band_rank=44&Refer=top)
+1. [家长呼吁取消家委会和护校岗](https://s.weibo.com//weibo?q=%E5%AE%B6%E9%95%BF%E5%91%BC%E5%90%81%E5%8F%96%E6%B6%88%E5%AE%B6%E5%A7%94%E4%BC%9A%E5%92%8C%E6%8A%A4%E6%A0%A1%E5%B2%97&t=31&band_rank=45&Refer=top)
+1. [云初令尺度](https://s.weibo.com//weibo?q=%23%E4%BA%91%E5%88%9D%E4%BB%A4%E5%B0%BA%E5%BA%A6%23&t=31&band_rank=46&Refer=top)
+   [新]
+1. [黑momo爆料风波回应](https://s.weibo.com//weibo?q=%23%E9%BB%91momo%E7%88%86%E6%96%99%E9%A3%8E%E6%B3%A2%E5%9B%9E%E5%BA%94%23&t=31&band_rank=47&Refer=top)
+   [新]
+1. [曝Bigwei任iG主教练](https://s.weibo.com//weibo?q=%23%E6%9B%9DBigwei%E4%BB%BBiG%E4%B8%BB%E6%95%99%E7%BB%83%23&t=31&band_rank=48&Refer=top)
+1. [影视寒冬已经寒到电视剧里了](https://s.weibo.com//weibo?q=%E5%BD%B1%E8%A7%86%E5%AF%92%E5%86%AC%E5%B7%B2%E7%BB%8F%E5%AF%92%E5%88%B0%E7%94%B5%E8%A7%86%E5%89%A7%E9%87%8C%E4%BA%86&t=31&band_rank=49&Refer=top)
+1. [蔚来智驾付费订阅8000人](https://s.weibo.com//weibo?q=%E8%94%9A%E6%9D%A5%E6%99%BA%E9%A9%BE%E4%BB%98%E8%B4%B9%E8%AE%A2%E9%98%858000%E4%BA%BA&t=31&band_rank=50&Refer=top)
 1. [中共中央政治局召开会议](https://s.weibo.com//weibo?q=%23%E4%B8%AD%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E5%8F%AC%E5%BC%80%E4%BC%9A%E8%AE%AE%23&Refer=new_time)
    [热]
 1. [纽约法官安慰17岁杀人嫌犯](https://s.weibo.com//weibo?q=%E7%BA%BD%E7%BA%A6%E6%B3%95%E5%AE%98%E5%AE%89%E6%85%B017%E5%B2%81%E6%9D%80%E4%BA%BA%E5%AB%8C%E7%8A%AF&t=31&band_rank=1&Refer=top)
